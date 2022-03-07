@@ -2,11 +2,6 @@
 5 boards, designed 2022-02-22
 ## Pinout
 ![image](https://user-images.githubusercontent.com/7078138/157037702-bef4d977-e781-459f-ae9c-57d3b826614e.png)
-
-ESC1 IO4<br/>
-ESC2 IO2<br/>
-ESC3 IO15<br/>
-ESC4 IO13
 ## Auto flashing errata:
 * ESC2 needs to be bridged to ground
 * RTS was mistakenly labeled as CTS
