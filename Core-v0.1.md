@@ -1,7 +1,7 @@
 # Core v0.1
 5 boards, designed 2022-02-22
 ## Pinout
-![image](https://user-images.githubusercontent.com/7078138/157034422-6515e24d-2e44-45ee-956d-301a195df7c0.png)
+![image](https://user-images.githubusercontent.com/7078138/157037702-bef4d977-e781-459f-ae9c-57d3b826614e.png)
 
 ESC1 IO4<br/>
 ESC2 IO2<br/>
