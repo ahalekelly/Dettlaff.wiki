@@ -1,5 +1,11 @@
 # Core v0.1
 5 boards, designed 2022-02-22
+## Pinout
+![image](https://user-images.githubusercontent.com/7078138/157034422-6515e24d-2e44-45ee-956d-301a195df7c0.png)
+ESC1 IO4
+ESC2 IO2
+ESC3 IO15
+ESC4 IO13
 ## Auto flashing errata:
 * ESC2 needs to be bridged to ground
 * RTS was mistakenly labeled as CTS
